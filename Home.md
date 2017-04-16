@@ -1,0 +1,3 @@
+Welcome to the Hello-world wiki!
+
+What I wrote down here, doesn't mean anything, since this repo is just for leraning. It's the first time for using github.com all by myself, so wish me luck and may god bless U all...
